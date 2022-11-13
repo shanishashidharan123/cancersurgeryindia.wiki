@@ -1,5 +1,3 @@
-Welcome to the cancersurgeryindia wiki!
-
 Relative Responsive Design - Web Layout of Cancer Surgery India
 
 A relative Responsive Design for higher screens (browser width more than 1366px), using relative CSS units like %, em and vw.
